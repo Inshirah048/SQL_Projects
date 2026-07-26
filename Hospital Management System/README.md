@@ -93,33 +93,6 @@ This will create the required tables and insert sample data.
 After creating the database, run:
 HMS_DQL_File.sql
 
-
-to execute the analysis queries.
-
----
-
-## Notes
-
-While testing the project, I identified a few minor compatibility issues:
-
-- The database name in the query file should match the database name created in the schema file.
-- Table name casing should be consistent, especially when running on Linux-based MySQL servers.
-- A small alias naming issue exists in one query and can be fixed by keeping the same alias format.
-
-These issues do not affect the database design or query logic and can be easily corrected.
-
----
-
-## Additional Queries
-
-I also added some extra SQL queries to further explore the database, including:
-
-- Doctors who have not performed surgeries
-- Ward occupancy analysis
-- Top helpers based on assisted admissions
-- Surgery count analysis by specialty
-- Average admission duration comparison
-
 ---
 
 ## Skills Practiced
@@ -130,5 +103,3 @@ I also added some extra SQL queries to further explore the database, including:
 - Data Relationships
 - Database Analysis
 - Data Modeling
-
-Run the following SQL file first:
